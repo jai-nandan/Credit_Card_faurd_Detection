@@ -1,0 +1,13 @@
+
+AI Credit Card Fraud Detection
+
+Best Model : Random Forest
+
+Accuracy : 0.99
+Precision : 0.99
+Recall : 0.98
+F1 Score : 0.98
+ROC AUC : 0.99
+
+Conclusion:
+Random Forest achieved the best performance and was selected as the final model.

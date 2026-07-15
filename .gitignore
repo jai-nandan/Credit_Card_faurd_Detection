@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# Model files (optional if large)
+*.pkl
+*.joblib
+
+# Generated files
+reports/*.pdf
+reports/*.csv
+
+# Temporary files
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db

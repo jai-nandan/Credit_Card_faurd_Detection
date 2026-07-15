@@ -1,0 +1,409 @@
+/* ==========================================
+   AI Credit Card Fraud Detection Dashboard
+   Professional Banking Theme
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+html,
+body,
+[class*="css"]{
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main App */
+
+.stApp{
+    background: linear-gradient(
+        135deg,
+        #081120,
+        #0d1b2a,
+        #102840,
+        #0d1b2a
+    );
+    color:white;
+}
+
+/* Hide Streamlit Menu */
+
+#MainMenu{
+    visibility:hidden;
+}
+
+footer{
+    visibility:hidden;
+}
+
+header{
+    visibility:hidden;
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"]{
+
+    background:linear-gradient(
+        180deg,
+        #07111f,
+        #0b2038
+    );
+
+    border-right:1px solid rgba(255,255,255,0.08);
+
+}
+
+/* Titles */
+
+h1{
+
+    color:#4fc3ff;
+
+    font-weight:800;
+
+    letter-spacing:1px;
+
+}
+
+h2{
+
+    color:white;
+
+    font-weight:700;
+
+}
+
+h3{
+
+    color:#77d8ff;
+
+}
+
+/* Divider */
+
+hr{
+
+    border:1px solid rgba(255,255,255,0.10);
+
+}
+
+/* Metric Cards */
+
+div[data-testid="metric-container"]{
+
+    background:rgba(255,255,255,0.05);
+
+    border-radius:20px;
+
+    padding:20px;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+    0 8px 30px rgba(0,0,0,0.35);
+
+    transition:0.3s;
+
+}
+
+div[data-testid="metric-container"]:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 12px 40px rgba(79,195,255,.25);
+
+}
+
+/* Buttons */
+
+.stButton>button{
+
+    width:100%;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:12px;
+
+    background:linear-gradient(
+        90deg,
+        #0ea5ff,
+        #1f6fff
+    );
+
+    color:white;
+
+    font-weight:600;
+
+    transition:0.3s;
+
+}
+
+.stButton>button:hover{
+
+    transform:scale(1.03);
+
+    background:linear-gradient(
+        90deg,
+        #38bdf8,
+        #2563eb
+    );
+
+}
+
+/* Download Button */
+
+.stDownloadButton>button{
+
+    width:100%;
+
+    border-radius:12px;
+
+    border:none;
+
+    background:#00c853;
+
+    color:white;
+
+    font-weight:600;
+
+}
+
+/* Inputs */
+
+.stTextInput>div>div>input,
+
+.stNumberInput input,
+
+.stSelectbox div[data-baseweb="select"],
+
+.stTextArea textarea{
+
+    background:#13263c;
+
+    color:white;
+
+    border-radius:10px;
+
+}
+
+/* Slider */
+
+.stSlider{
+
+    color:#4fc3ff;
+
+}
+
+/* DataFrame */
+
+[data-testid="stDataFrame"]{
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+/* Tables */
+
+table{
+
+    border-collapse:collapse;
+
+}
+
+thead{
+
+    background:#0ea5ff;
+
+}
+
+tbody{
+
+    background:#13263c;
+
+}
+
+/* Success */
+
+.stSuccess{
+
+    border-radius:15px;
+
+}
+
+/* Warning */
+
+.stWarning{
+
+    border-radius:15px;
+
+}
+
+/* Error */
+
+.stError{
+
+    border-radius:15px;
+
+}
+
+/* Info */
+
+.stInfo{
+
+    border-radius:15px;
+
+}
+
+/* File Uploader */
+
+section[data-testid="stFileUploader"]{
+
+    border-radius:15px;
+
+    border:2px dashed #2196f3;
+
+    background:#10233b;
+
+}
+
+/* Expander */
+
+.streamlit-expanderHeader{
+
+    font-weight:600;
+
+}
+
+/* Charts */
+
+.js-plotly-plot{
+
+    border-radius:20px;
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#07111f;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2196f3;
+
+    border-radius:20px;
+
+}
+
+/* Card */
+
+.card{
+
+    background:rgba(255,255,255,0.05);
+
+    border-radius:20px;
+
+    padding:20px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+}
+
+/* KPI */
+
+.kpi{
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+/* Risk Colors */
+
+.safe{
+
+    color:#00e676;
+
+}
+
+.low{
+
+    color:#7cffcb;
+
+}
+
+.medium{
+
+    color:#ffd54f;
+
+}
+
+.high{
+
+    color:#ff9800;
+
+}
+
+.critical{
+
+    color:#ff1744;
+
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.block-container{
+
+    animation:fadeIn .6s ease-in-out;
+
+}
+
+/* Footer */
+
+.footer{
+
+    text-align:center;
+
+    padding:20px;
+
+    color:#999;
+
+}
